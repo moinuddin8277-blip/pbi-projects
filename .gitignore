@@ -1,0 +1,5 @@
+﻿node_modules/
+*.pbix
+__preview_load_error__
+Thumbs.db
+.DS_Store
